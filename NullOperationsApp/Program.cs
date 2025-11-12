@@ -22,6 +22,11 @@ namespace NullOperationsApp
             DayChecker dayChecker = new DayChecker();
             dayChecker.ShowDayOfWeek();
             Console.WriteLine("\nTask 4 completed successfully!");
+
+            Console.WriteLine("=== Task 5: Loops ===");
+            LoopTasks loopTasks = new LoopTasks();
+            loopTasks.RunLoops();
+            Console.WriteLine("\nTask 5 completed successfully!");
         }
     }
 }
